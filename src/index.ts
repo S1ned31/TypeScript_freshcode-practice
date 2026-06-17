@@ -10,9 +10,6 @@ const age1: number = 29;
 const name2: string = 'Марина';
 const age2: number = 20;
 
-// const hobbi: string = 'фотографія';
-// const experience: number = 20
-
 const startButton = document.querySelector(
     '#scriptStartButton',
 ) as HTMLButtonElement;
